@@ -1,0 +1,5 @@
+.snakemake/
+data_backup/
+results_backup/
+__pycache__/
+*.pyc

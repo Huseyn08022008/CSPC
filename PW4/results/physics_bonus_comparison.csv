@@ -1,0 +1,6 @@
+Model,Number of features,Test R2
+Linear Regression,8,0.58017
+Polynomial Degree 2,44,0.768633
+Polynomial Degree 3,164,0.881268
+Polynomial Degree 4,494,-4.20613
+Physics-informed Linear Regression,9,0.8075078319796984
